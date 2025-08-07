@@ -7,4 +7,4 @@
 # *.blocked-domain.net
 # ||another-blocked-site.org^
 
-||pwn.college^
+||pwn.college

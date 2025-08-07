@@ -100,7 +100,7 @@ You can add custom domains in two ways:
 ### List Format
 
 The merged list follows the standard GFWList/AutoProxy format:
-- `||domain.com^` - Block domain and all subdomains
+- `||domain.com` - Block domain and all subdomains
 - `|http://example.com` - Block specific URL
 - `@@||whitelist.com^` - Whitelist (allow) domain
 - `!` - Comments
