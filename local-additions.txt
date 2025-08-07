@@ -1,0 +1,10 @@
+# Local additions to the GFWList
+# Add your custom domains/URLs here, one per line
+# Comments start with #
+# 
+# Examples:
+# example.com
+# *.blocked-domain.net
+# ||another-blocked-site.org^
+
+||pwn.college^

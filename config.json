@@ -1,0 +1,7 @@
+{
+    "upstream_url": "https://raw.githubusercontent.com/gfwlist/gfwlist/master/list.txt",
+    "output_file": "list.txt",
+    "local_additions_file": "local-additions.txt",
+    "log_file": "update.log",
+    "update_frequency": "weekly"
+}
